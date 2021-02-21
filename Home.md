@@ -13,6 +13,7 @@
 [cnCalc中文](https://www.cncalc.org/)  
 ...  
 * 资料  
+[索引](https://bible.planet-casio.com/lephenixnoir/resource-compendium.html)  
 [Prizm Wiki](https://prizm.cemetech.net/index.php?title=Prizm_Programming_Portal)  
 [Planet Casio’s Bible](https://bible.planet-casio.com/)  
 ...  
