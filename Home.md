@@ -3,7 +3,7 @@
 
 额外的
 =====
-如果你想开发PRIZM程序(ADD-IN)，却不知从何开始，我很高兴为你提供一些资料:  
+如果你想开发PRIZM程序(ADD-IN)，却不知从何开始，我很高兴为你提供一些资源:  
 * [一些建议](https://gbl08ma.com/advice-on-casio-prizm-development/#comment-382093)
 * 论坛  
 [Cemetech英语](https://www.cemetech.net/forum/index.php)  
@@ -17,3 +17,4 @@
 [Prizm Wiki](https://prizm.cemetech.net/index.php?title=Prizm_Programming_Portal)  
 [Planet Casio’s Bible](https://bible.planet-casio.com/)  
 ...  
+在论坛和github上可以找到一些项目源码.  
