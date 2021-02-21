@@ -16,4 +16,3 @@
 [Prizm Wiki](https://prizm.cemetech.net/index.php?title=Prizm_Programming_Portal)  
 [Planet Casio’s Bible](https://bible.planet-casio.com/)  
 ...  
-![Forum Casio](https://www.planet-casio.com/images/bannieres/boutonpc.png "Forum Casio")
